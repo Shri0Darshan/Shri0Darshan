@@ -24,47 +24,65 @@ improving my programming fundamentals through projects and DSA practice.
 
 ------------------------------------------------------------------------
 
-## 🛠️ Skills
+## 🛠️ Tech Stack
 
-### Programming
+### 💻 Languages
 
--   Java
--   Python
--   C
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+</p>
 
-### Web & Frontend
+### 🌐 Web & Frontend
 
--   HTML
--   CSS
--   JavaScript
--   Angular
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
+</p>
 
-### Backend
+### ⚙️ Backend & Frameworks
 
--   Java Full Stack
--   Spring Boot
--   REST APIs
--   JPA / Hibernate
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=postman&logoColor=white" alt="REST API"/>
+  <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="JPA"/>
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate"/>
+  <img src="https://img.shields.io/badge/Java%20Full%20Stack-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Full Stack"/>
+</p>
 
-### Database
+### 🗄️ Database
 
--   MySQL
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
 
-### Core Concepts
+### 🧠 Core Computer Science
 
--   Object-Oriented Programming
--   Data Structures & Algorithms
--   Database Management Systems
--   Problem Solving
+<p align="center">
+  <img src="https://img.shields.io/badge/DSA-FF6F00?style=for-the-badge&logo=leetcode&logoColor=white" alt="Data Structures & Algorithms"/>
+  <img src="https://img.shields.io/badge/OOP-8E44AD?style=for-the-badge&logo=java&logoColor=white" alt="OOP"/>
+  <img src="https://img.shields.io/badge/DBMS-34495E?style=for-the-badge&logo=mysql&logoColor=white" alt="DBMS"/>
+  <img src="https://img.shields.io/badge/Operating%20Systems-34495E?style=for-the-badge&logo=linux&logoColor=white" alt="Operating Systems"/>
+  <img src="https://img.shields.io/badge/Computer%20Networks-2980B9?style=for-the-badge&logo=cisco&logoColor=white" alt="Computer Networks"/>
+  <img src="https://img.shields.io/badge/Problem%20Solving-2E8B57?style=for-the-badge&logo=leetcode&logoColor=white" alt="Problem Solving"/>
+</p>
 
-### Developer Tools
+### 🛠️ Tools & Platforms
 
--   Git
--   GitHub
--   IntelliJ IDEA
--   Eclipse IDE
--   VS Code
--   MySQL
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
+  <img src="https://img.shields.io/badge/Eclipse%20IDE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse IDE"/>
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+</p>
 
 ------------------------------------------------------------------------
 
