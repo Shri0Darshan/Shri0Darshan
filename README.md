@@ -118,7 +118,8 @@ and identifying deviations from its planned route.
 comparison - Route deviation detection - Identification of unexpected
 movement
 
-**Focus:** Vehicle tracking, route monitoring and deviation detection
+Focus: Vehicle tracking, route monitoring and deviation detection
+
 ------------------------------------------------------------------------
 
 ## 📜 Certifications
