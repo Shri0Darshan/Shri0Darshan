@@ -175,10 +175,10 @@ Focus: Vehicle tracking, route monitoring and deviation detection
 
 ## 🌐 Connect With Me
 
--   💼 **LinkedIn:** [Darshan Mali](https://www.linkedin.com/)
--   💻 **GitHub:** [Darshan Mali](https://github.com/)
--   🧠 **LeetCode:** [Darshan Mali](https://leetcode.com/)
--   🟠 **CodeChef:** [Darshan Mali](https://www.codechef.com/)
+-   💼 **LinkedIn:** [Link](https://www.linkedin.com/in/darshanmali9820)
+-   💻 **GitHub:** [Link](https://github.com/)
+-   🧠 **LeetCode:** [Link](https://leetcode.com/u/DARSHAN86/)
+-   🟠 **CodeChef:** [Link](https://www.codechef.com/users/darshanpmali86)
 
 ------------------------------------------------------------------------
 
